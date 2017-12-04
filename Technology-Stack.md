@@ -4,7 +4,7 @@
 
 ## Web Application Framework
 
-**Spring Framework** : This was a fairly obvious choice for the team due to all of us understanding and previously worked with the Java programming language. Though some of the team members have worked on other web frameworks/languages like Node and Django, the verbosity and great type checking ability of Java will make building our application more secure and steer us away from mistakes.
+**Spring Framework** : This was a fairly obvious choice for the team due to all of us understanding and previously working with the Java programming language. Though some of the team members have worked on other web frameworks/languages (i.e. Node and Django), the verbosity and type checking ability of Java will make building our application more understandable and will help steer us away from mistakes.
 
 ## Database
 
