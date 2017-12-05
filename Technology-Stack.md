@@ -12,4 +12,4 @@
 
 ## Database
 
-**MySQL** : SQL is a relational-database while NoSQL is not. Though production will be high with the use of a NoSQL database, the fundamental structure of SQL will help everyone on the team understand the structure (thus the name, **S** tructured **Q** uery **L** anguage) of our database.
+**MySQL** : Because our application has a lot of obvious relationships between the different data types we are going to create, choosing MySQL was our best bet to clearly represent those relationships. MySQL has been tried-and-true. Its consistency, durability, and liveliness made it a winner in our decision for a database management system.
