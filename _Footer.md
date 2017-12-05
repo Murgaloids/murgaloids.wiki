@@ -1,1 +1,1 @@
-Team Murgaloids is **Derrick Nguyen** , **Michael Black** , **Christina Blydt-Hansen** , **Kumin In** , **David Van**
+Team Murgaloids is **Derrick Nguyen** , **Michael Black** , **Christian Blydt-Hansen** , **Kumin In** , **David Van**
