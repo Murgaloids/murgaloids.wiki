@@ -15,4 +15,4 @@ We are going to utilized GitFlow the way it is intended to be used. Here are som
 - Every commit should be **production ready**
 - Pull requests should only be accepted once the majority of the team members agree that it should be accepted
 - Each use case should be produced in its own separate branch to separate concerns
-- If a pull request receives comments/concerns about the quality of the code and the majority of the team members agree with those concerts, the requester should make those changes and get the &quot;okays&quot; from the majority of the team members before pushing to the master branch
+- If a pull request receives comments/concerns about the quality of the code and the majority of the team members agree with those concerns, the requester should make those changes and get the &quot;okays&quot; from the majority of the team members before pushing to the master branch
