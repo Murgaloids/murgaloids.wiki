@@ -12,4 +12,4 @@
 
 ## Database
 
-**MySQL** : Because our application has a lot of obvious relationships between the different data types we are going to create, choosing MySQL was our best bet to clearly represent those relationships. MySQL has been tried-and-true. Its consistency, durability, and liveliness made it a winner in our decision for a database management system.
+**MySQL** : Because our application has a lot of obvious relationships between the different data types we are going to create, choosing MySQL was our best bet to clearly represent those relationships. MySQL has been tried-and-true. Its consistency, durability, and liveness made it a winner in our decision for a database management system.
