@@ -6,6 +6,10 @@
 
 **Spring Boot** : This was a fairly obvious choice for the team due to all of us understanding and previously working with the Java programming language. Though some of the team members have worked on other web frameworks/languages (i.e. Node and Django), the verbosity and type checking ability of Java will make building our application more understandable and will help steer us away from mistakes. In addition, Spring Boot is an opinionated framework that comes with many out-of-the-box configurations. It will be very easy to get things going with it.
 
+## Front-End Web Application Framework
+
+**Angular** : The choice was either to choose Angular or React. We decided to go with Angular for many reasons. The first reason being the use of TypeScript. Type checking is a huge deal for a team that has mainly worked with Java to maximum understandability with its type checking ability (hence its name). Another reason is its ability to quickly generate boilerplate code and re-usable components. This will help us rapidly build our product and avoid non-standards because everything written will be the "Angular" way. Lastly, we decided to go with Angular because it is a framework, not a library. With Angular, we get everything out-of-the-box. With React, you have to also configure it to work with Redux, React Router, and Babel. Utilizing all those technologies will just cause more hassle rather than productiveness.
+
 ## Database
 
 **MySQL** : SQL is a relational-database while NoSQL is not. Though production will be high with the use of a NoSQL database, the fundamental structure of SQL will help everyone on the team understand the structure (thus the name, **S** tructured **Q** uery **L** anguage) of our database.
