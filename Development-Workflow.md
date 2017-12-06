@@ -14,6 +14,6 @@ We are going to utilized Git Flow the way it is intended to be used. Here are so
 
 - Every commit should be **production ready**
 - Each use case should be produced in its own separate branch to separate concerns
-- Each use case should have unit tests to prove that the relatively small piece of code is doing what it is intended to do
+- Each use case should have [unit tests](http://searchsoftwarequality.techtarget.com/definition/unit-testing) to prove that the relatively small piece of code is doing what it is intended to do
 - Pull requests should only be accepted once the majority of the team members agree that it should be accepted
 - If a pull request receives comments/concerns about the quality of the code and the majority of the team members agree with those concerns, the requester should make those changes and get the &quot;okays&quot; from the majority of the team members before merging with the master branch
