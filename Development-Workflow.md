@@ -1,6 +1,6 @@
 ## What is Git Flow?
 
-According to Brandom Morelli on his Medium article, &quot;Trunk-based Development vs. Git Flow&quot;, Git flow is where you have one main development branch with strict access to it, often called the **development** branch.
+According to [Brandom Morelli](https://codeburst.io/@bmorelli25) on his Medium article, [&quot;Trunk-based Development vs. Git Flow&quot;](https://codeburst.io/trunk-based-development-vs-git-flow-a0212a6cae64), Git flow is where you have one main development branch with strict access to it, often called the **development** branch.
 
 Developers create **feature** branches from this main branch and work on them. Once they are done, they create pull requests. In pull requests, other developers comment on changes and may have discussions. Once an agreement has been made, the feature branch will be merged with the main branch.
 
