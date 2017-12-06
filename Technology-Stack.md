@@ -1,6 +1,6 @@
 ## Cloud-Base Server
 
-**Digital Ocean Droplet** : Our team has decided to choose DO Droplet instead of an AWS EC2 instance because of its selling points – simplicity, pricing, and high-performance virtual servers. It is fairly straightforward setting up a server with a Digital Ocean Droplet relatively compared to an an AWS EC2 instance.
+**Digital Ocean Droplet** : Our team has decided to choose a DO Droplet instead of an AWS EC2 instance because of Digital Ocean's selling points – simplicity, pricing, and high-performance virtual servers. It is fairly straightforward setting up a server with a DO Droplet compared to an AWS EC2 instance.
 
 ## Web Application Framework
 
@@ -8,7 +8,7 @@
 
 ## Front-End Web Application Framework
 
-**Angular** : The choice was either to choose Angular or React. We decided to go with Angular for many reasons. The first reason being the use of TypeScript. Type checking is a huge deal for a team that has mainly worked with Java to maximum understandability with its type checking ability (hence its name). Another reason is its ability to quickly generate boilerplate code and re-usable components. This will help us rapidly build our product and avoid non-standards because everything written will be the "Angular" way. Lastly, we decided to go with Angular because it is a framework, not a library. With Angular, we get everything out-of-the-box. With React, you have to also configure it to work with Redux, React Router, and Babel. Utilizing all those technologies will just cause more hassle rather than productiveness.
+**Angular** : The choice was either to choose Angular or React. We decided to go with Angular for many reasons. The first reason being the use of TypeScript. Type checking is a huge deal for a team that has mainly worked with Java to maximum understandability (hence its name). Angular's ability to quickly generate boilerplate code and re-usable components is very appealing. This will help us rapidly build our product and avoid non-standards since everything written will be the "Angular" way. Lastly, we decided to go with Angular because it is a **framework**, not a library. With Angular, we get everything out-of-the-box. With React, you have to configure it to work with Redux, React Router, and Babel. Utilizing all those technologies will just cause more hassle to the rest of the team rather than productiveness.
 
 ## Database
 
