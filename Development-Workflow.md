@@ -6,7 +6,7 @@ Developers create **feature** branches from this main branch and work on them. O
 
 ## Why Git Flow?
 
-Git Flow is a great development workflow when working with a group of mostly junior developers. As everyone in Murgaloids do not have senior level software development skills in the industry, it is best to closely monitor the work that is being produced. GitFlow also allows developers to learn from one another and help them improve on their skills faster.
+Git Flow is a great development workflow when working with a group of mostly junior developers. As everyone in Murgaloids do not have senior level software development skills in the industry, it is best to closely monitor the work that is being produced. Git Flow also allows developers to learn from one another and help them improve on their skills faster.
 
 ## How Murgaloids are Using Git Flow
 
